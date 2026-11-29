@@ -1,6 +1,6 @@
 {
-  "current_day": 107,
-  "lang_index": 106,
+  "current_day": 108,
+  "lang_index": 107,
   "history": [
     {
       "date": "2026-08-18",
@@ -1353,6 +1353,19 @@
         "day106_problem03_string_algorithms_and_parsing.sql",
         "day106_problem04_string_algorithms_and_parsing.sql",
         "day106_problem05_string_algorithms_and_parsing.sql"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "day": 107,
+      "language": "lua",
+      "problems_count": 5,
+      "files": [
+        "day107_problem01_hash_maps_and_lookup_tables.lua",
+        "day107_problem02_hash_maps_and_lookup_tables.lua",
+        "day107_problem03_hash_maps_and_lookup_tables.lua",
+        "day107_problem04_hash_maps_and_lookup_tables.lua",
+        "day107_problem05_hash_maps_and_lookup_tables.lua"
       ]
     }
   ]
