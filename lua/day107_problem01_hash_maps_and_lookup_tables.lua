@@ -6,3 +6,5 @@
 
 -- Implementation for Day 107 Problem 1 in Lua
 -- Topic: Hash Maps and Lookup Tables
+
+-- Test harness & execution verification
