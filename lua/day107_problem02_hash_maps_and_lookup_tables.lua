@@ -4,4 +4,5 @@
 -- Daily Coding Practice & Algorithmic Problem Solving
 -- ==============================================================================
 
--- Problem 2 Scaffold for Lua
+-- Implementation for Day 107 Problem 2 in Lua
+-- Topic: Hash Maps and Lookup Tables
