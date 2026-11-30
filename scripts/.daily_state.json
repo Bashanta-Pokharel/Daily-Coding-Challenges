@@ -1,6 +1,6 @@
 {
-  "current_day": 108,
-  "lang_index": 107,
+  "current_day": 109,
+  "lang_index": 108,
   "history": [
     {
       "date": "2026-08-18",
@@ -1366,6 +1366,19 @@
         "day107_problem03_hash_maps_and_lookup_tables.lua",
         "day107_problem04_hash_maps_and_lookup_tables.lua",
         "day107_problem05_hash_maps_and_lookup_tables.lua"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "day": 108,
+      "language": "julia",
+      "problems_count": 5,
+      "files": [
+        "day108_problem01_object-oriented_and_structural_design.jl",
+        "day108_problem02_object-oriented_and_structural_design.jl",
+        "day108_problem03_object-oriented_and_structural_design.jl",
+        "day108_problem04_object-oriented_and_structural_design.jl",
+        "day108_problem05_object-oriented_and_structural_design.jl"
       ]
     }
   ]
