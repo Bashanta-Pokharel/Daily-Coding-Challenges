@@ -6,3 +6,5 @@
 
 # Implementation for Day 108 Problem 5 in Julia
 # Topic: Object-Oriented and Structural Design
+
+# Test harness & execution verification
