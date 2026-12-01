@@ -6,3 +6,5 @@
 
 -- Implementation for Day 109 Problem 3 in Haskell
 -- Topic: Recursion and Divide-and-Conquer
+
+-- Test harness & execution verification
