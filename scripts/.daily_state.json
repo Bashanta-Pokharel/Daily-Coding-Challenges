@@ -1,6 +1,6 @@
 {
-  "current_day": 109,
-  "lang_index": 108,
+  "current_day": 110,
+  "lang_index": 109,
   "history": [
     {
       "date": "2026-08-18",
@@ -1379,6 +1379,19 @@
         "day108_problem03_object-oriented_and_structural_design.jl",
         "day108_problem04_object-oriented_and_structural_design.jl",
         "day108_problem05_object-oriented_and_structural_design.jl"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "day": 109,
+      "language": "haskell",
+      "problems_count": 5,
+      "files": [
+        "day109_problem01_recursion_and_divide-and-conquer.hs",
+        "day109_problem02_recursion_and_divide-and-conquer.hs",
+        "day109_problem03_recursion_and_divide-and-conquer.hs",
+        "day109_problem04_recursion_and_divide-and-conquer.hs",
+        "day109_problem05_recursion_and_divide-and-conquer.hs"
       ]
     }
   ]
