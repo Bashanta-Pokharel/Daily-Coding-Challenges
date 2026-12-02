@@ -4,4 +4,5 @@
 # Daily Coding Practice & Algorithmic Problem Solving
 # ==============================================================================
 
-# Problem 1 Scaffold for Elixir
+# Implementation for Day 110 Problem 1 in Elixir
+# Topic: Binary Search and Sliding Windows
