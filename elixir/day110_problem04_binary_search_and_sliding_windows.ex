@@ -6,3 +6,5 @@
 
 # Implementation for Day 110 Problem 4 in Elixir
 # Topic: Binary Search and Sliding Windows
+
+# Test harness & execution verification
