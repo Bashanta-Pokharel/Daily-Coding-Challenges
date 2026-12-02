@@ -1,6 +1,6 @@
 {
-  "current_day": 110,
-  "lang_index": 109,
+  "current_day": 111,
+  "lang_index": 110,
   "history": [
     {
       "date": "2026-08-18",
@@ -1392,6 +1392,19 @@
         "day109_problem03_recursion_and_divide-and-conquer.hs",
         "day109_problem04_recursion_and_divide-and-conquer.hs",
         "day109_problem05_recursion_and_divide-and-conquer.hs"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "day": 110,
+      "language": "elixir",
+      "problems_count": 5,
+      "files": [
+        "day110_problem01_binary_search_and_sliding_windows.ex",
+        "day110_problem02_binary_search_and_sliding_windows.ex",
+        "day110_problem03_binary_search_and_sliding_windows.ex",
+        "day110_problem04_binary_search_and_sliding_windows.ex",
+        "day110_problem05_binary_search_and_sliding_windows.ex"
       ]
     }
   ]
