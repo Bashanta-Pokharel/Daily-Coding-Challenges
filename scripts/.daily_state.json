@@ -1,6 +1,6 @@
 {
-  "current_day": 111,
-  "lang_index": 110,
+  "current_day": 112,
+  "lang_index": 111,
   "history": [
     {
       "date": "2026-08-18",
@@ -1405,6 +1405,19 @@
         "day110_problem03_binary_search_and_sliding_windows.ex",
         "day110_problem04_binary_search_and_sliding_windows.ex",
         "day110_problem05_binary_search_and_sliding_windows.ex"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "day": 111,
+      "language": "python",
+      "problems_count": 5,
+      "files": [
+        "day111_problem01_sorting_algorithms_and_heuristics.py",
+        "day111_problem02_sorting_algorithms_and_heuristics.py",
+        "day111_problem03_sorting_algorithms_and_heuristics.py",
+        "day111_problem04_sorting_algorithms_and_heuristics.py",
+        "day111_problem05_sorting_algorithms_and_heuristics.py"
       ]
     }
   ]
