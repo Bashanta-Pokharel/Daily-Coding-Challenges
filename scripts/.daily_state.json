@@ -1,6 +1,6 @@
 {
-  "current_day": 112,
-  "lang_index": 111,
+  "current_day": 113,
+  "lang_index": 112,
   "history": [
     {
       "date": "2026-08-18",
@@ -1418,6 +1418,19 @@
         "day111_problem03_sorting_algorithms_and_heuristics.py",
         "day111_problem04_sorting_algorithms_and_heuristics.py",
         "day111_problem05_sorting_algorithms_and_heuristics.py"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day": 112,
+      "language": "javascript",
+      "problems_count": 5,
+      "files": [
+        "day112_problem01_stacks_and_queues_data_structures.js",
+        "day112_problem02_stacks_and_queues_data_structures.js",
+        "day112_problem03_stacks_and_queues_data_structures.js",
+        "day112_problem04_stacks_and_queues_data_structures.js",
+        "day112_problem05_stacks_and_queues_data_structures.js"
       ]
     }
   ]
