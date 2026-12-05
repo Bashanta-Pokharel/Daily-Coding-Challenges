@@ -1,6 +1,6 @@
 {
-  "current_day": 113,
-  "lang_index": 112,
+  "current_day": 114,
+  "lang_index": 113,
   "history": [
     {
       "date": "2026-08-18",
@@ -1431,6 +1431,19 @@
         "day112_problem03_stacks_and_queues_data_structures.js",
         "day112_problem04_stacks_and_queues_data_structures.js",
         "day112_problem05_stacks_and_queues_data_structures.js"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "day": 113,
+      "language": "typescript",
+      "problems_count": 5,
+      "files": [
+        "day113_problem01_linked_lists_and_pointer_graphs.ts",
+        "day113_problem02_linked_lists_and_pointer_graphs.ts",
+        "day113_problem03_linked_lists_and_pointer_graphs.ts",
+        "day113_problem04_linked_lists_and_pointer_graphs.ts",
+        "day113_problem05_linked_lists_and_pointer_graphs.ts"
       ]
     }
   ]
