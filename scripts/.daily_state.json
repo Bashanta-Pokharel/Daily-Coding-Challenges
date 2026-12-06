@@ -1,6 +1,6 @@
 {
-  "current_day": 114,
-  "lang_index": 113,
+  "current_day": 115,
+  "lang_index": 114,
   "history": [
     {
       "date": "2026-08-18",
@@ -1444,6 +1444,19 @@
         "day113_problem03_linked_lists_and_pointer_graphs.ts",
         "day113_problem04_linked_lists_and_pointer_graphs.ts",
         "day113_problem05_linked_lists_and_pointer_graphs.ts"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "day": 114,
+      "language": "c",
+      "problems_count": 5,
+      "files": [
+        "day114_problem01_binary_trees_and_tree_traversals.c",
+        "day114_problem02_binary_trees_and_tree_traversals.c",
+        "day114_problem03_binary_trees_and_tree_traversals.c",
+        "day114_problem04_binary_trees_and_tree_traversals.c",
+        "day114_problem05_binary_trees_and_tree_traversals.c"
       ]
     }
   ]
