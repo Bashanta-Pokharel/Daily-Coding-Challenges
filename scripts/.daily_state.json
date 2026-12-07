@@ -1,6 +1,6 @@
 {
-  "current_day": 115,
-  "lang_index": 114,
+  "current_day": 116,
+  "lang_index": 115,
   "history": [
     {
       "date": "2026-08-18",
@@ -1457,6 +1457,19 @@
         "day114_problem03_binary_trees_and_tree_traversals.c",
         "day114_problem04_binary_trees_and_tree_traversals.c",
         "day114_problem05_binary_trees_and_tree_traversals.c"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "day": 115,
+      "language": "cpp",
+      "problems_count": 5,
+      "files": [
+        "day115_problem01_graph_algorithms_bfs_and_dfs.cpp",
+        "day115_problem02_graph_algorithms_bfs_and_dfs.cpp",
+        "day115_problem03_graph_algorithms_bfs_and_dfs.cpp",
+        "day115_problem04_graph_algorithms_bfs_and_dfs.cpp",
+        "day115_problem05_graph_algorithms_bfs_and_dfs.cpp"
       ]
     }
   ]
