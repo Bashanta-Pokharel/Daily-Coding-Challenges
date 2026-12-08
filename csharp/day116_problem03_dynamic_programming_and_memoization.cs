@@ -4,4 +4,5 @@
 // Daily Coding Practice & Algorithmic Problem Solving
 // ==============================================================================
 
-// Problem 3 Scaffold for C#
+// Implementation for Day 116 Problem 3 in C#
+// Topic: Dynamic Programming and Memoization
