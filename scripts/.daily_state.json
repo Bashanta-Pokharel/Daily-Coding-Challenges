@@ -1,6 +1,6 @@
 {
-  "current_day": 116,
-  "lang_index": 115,
+  "current_day": 117,
+  "lang_index": 116,
   "history": [
     {
       "date": "2026-08-18",
@@ -1470,6 +1470,19 @@
         "day115_problem03_graph_algorithms_bfs_and_dfs.cpp",
         "day115_problem04_graph_algorithms_bfs_and_dfs.cpp",
         "day115_problem05_graph_algorithms_bfs_and_dfs.cpp"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "day": 116,
+      "language": "csharp",
+      "problems_count": 5,
+      "files": [
+        "day116_problem01_dynamic_programming_and_memoization.cs",
+        "day116_problem02_dynamic_programming_and_memoization.cs",
+        "day116_problem03_dynamic_programming_and_memoization.cs",
+        "day116_problem04_dynamic_programming_and_memoization.cs",
+        "day116_problem05_dynamic_programming_and_memoization.cs"
       ]
     }
   ]
