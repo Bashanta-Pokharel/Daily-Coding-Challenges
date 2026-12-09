@@ -1,6 +1,6 @@
 {
-  "current_day": 117,
-  "lang_index": 116,
+  "current_day": 118,
+  "lang_index": 117,
   "history": [
     {
       "date": "2026-08-18",
@@ -1483,6 +1483,19 @@
         "day116_problem03_dynamic_programming_and_memoization.cs",
         "day116_problem04_dynamic_programming_and_memoization.cs",
         "day116_problem05_dynamic_programming_and_memoization.cs"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "day": 117,
+      "language": "java",
+      "problems_count": 5,
+      "files": [
+        "Day117_Problem01_bitwise_manipulation_and_masking.java",
+        "Day117_Problem02_bitwise_manipulation_and_masking.java",
+        "Day117_Problem03_bitwise_manipulation_and_masking.java",
+        "Day117_Problem04_bitwise_manipulation_and_masking.java",
+        "Day117_Problem05_bitwise_manipulation_and_masking.java"
       ]
     }
   ]
