@@ -19,3 +19,5 @@ public class Day117_Problem04_bitwise_manipulation_and_masking {
         System.out.println("Verification passed: " + verified);
     }
 }
+
+// Complexity: O(N) time, O(N) space
