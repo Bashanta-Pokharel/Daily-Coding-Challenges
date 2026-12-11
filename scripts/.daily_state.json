@@ -1,6 +1,6 @@
 {
-  "current_day": 119,
-  "lang_index": 118,
+  "current_day": 120,
+  "lang_index": 119,
   "history": [
     {
       "date": "2026-08-18",
@@ -1509,6 +1509,19 @@
         "day118_problem03_concurrency_and_async_pipelines.kt",
         "day118_problem04_concurrency_and_async_pipelines.kt",
         "day118_problem05_concurrency_and_async_pipelines.kt"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "day": 119,
+      "language": "swift",
+      "problems_count": 5,
+      "files": [
+        "day119_problem01_file_io_and_data_serialization.swift",
+        "day119_problem02_file_io_and_data_serialization.swift",
+        "day119_problem03_file_io_and_data_serialization.swift",
+        "day119_problem04_file_io_and_data_serialization.swift",
+        "day119_problem05_file_io_and_data_serialization.swift"
       ]
     }
   ]
