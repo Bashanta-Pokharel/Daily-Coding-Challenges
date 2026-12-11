@@ -4,4 +4,5 @@
 // Daily Coding Practice & Algorithmic Problem Solving
 // ==============================================================================
 
-// Problem 3 Scaffold for Swift
+// Implementation for Day 119 Problem 3 in Swift
+// Topic: File IO and Data Serialization
