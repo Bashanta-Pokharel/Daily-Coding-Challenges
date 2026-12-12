@@ -1,6 +1,6 @@
 {
-  "current_day": 120,
-  "lang_index": 119,
+  "current_day": 121,
+  "lang_index": 120,
   "history": [
     {
       "date": "2026-08-18",
@@ -1522,6 +1522,19 @@
         "day119_problem03_file_io_and_data_serialization.swift",
         "day119_problem04_file_io_and_data_serialization.swift",
         "day119_problem05_file_io_and_data_serialization.swift"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "day": 120,
+      "language": "go",
+      "problems_count": 5,
+      "files": [
+        "day120_problem01_error_handling_and_result_enums.go",
+        "day120_problem02_error_handling_and_result_enums.go",
+        "day120_problem03_error_handling_and_result_enums.go",
+        "day120_problem04_error_handling_and_result_enums.go",
+        "day120_problem05_error_handling_and_result_enums.go"
       ]
     }
   ]
