@@ -1,6 +1,6 @@
 {
-  "current_day": 121,
-  "lang_index": 120,
+  "current_day": 122,
+  "lang_index": 121,
   "history": [
     {
       "date": "2026-08-18",
@@ -1535,6 +1535,19 @@
         "day120_problem03_error_handling_and_result_enums.go",
         "day120_problem04_error_handling_and_result_enums.go",
         "day120_problem05_error_handling_and_result_enums.go"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "day": 121,
+      "language": "rust",
+      "problems_count": 5,
+      "files": [
+        "day121_problem01_variables.rs",
+        "day121_problem02_variables.rs",
+        "day121_problem03_variables.rs",
+        "day121_problem04_variables.rs",
+        "day121_problem05_variables.rs"
       ]
     }
   ]
