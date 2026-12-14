@@ -6,3 +6,5 @@
 
 // Implementation for Day 122 Problem 4 in PHP
 // Topic: Conditionals and Pattern Matching
+
+// Test harness & execution verification
