@@ -1,6 +1,6 @@
 {
-  "current_day": 122,
-  "lang_index": 121,
+  "current_day": 123,
+  "lang_index": 122,
   "history": [
     {
       "date": "2026-08-18",
@@ -1548,6 +1548,19 @@
         "day121_problem03_variables.rs",
         "day121_problem04_variables.rs",
         "day121_problem05_variables.rs"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "day": 122,
+      "language": "php",
+      "problems_count": 5,
+      "files": [
+        "day122_problem01_conditionals_and_pattern_matching.php",
+        "day122_problem02_conditionals_and_pattern_matching.php",
+        "day122_problem03_conditionals_and_pattern_matching.php",
+        "day122_problem04_conditionals_and_pattern_matching.php",
+        "day122_problem05_conditionals_and_pattern_matching.php"
       ]
     }
   ]
