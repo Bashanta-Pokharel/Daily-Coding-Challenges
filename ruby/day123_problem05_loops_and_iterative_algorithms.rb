@@ -6,3 +6,5 @@
 
 # Implementation for Day 123 Problem 5 in Ruby
 # Topic: Loops and Iterative Algorithms
+
+# Test harness & execution verification
