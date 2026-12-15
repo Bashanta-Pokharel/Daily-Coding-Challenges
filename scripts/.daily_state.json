@@ -1,6 +1,6 @@
 {
-  "current_day": 123,
-  "lang_index": 122,
+  "current_day": 124,
+  "lang_index": 123,
   "history": [
     {
       "date": "2026-08-18",
@@ -1561,6 +1561,19 @@
         "day122_problem03_conditionals_and_pattern_matching.php",
         "day122_problem04_conditionals_and_pattern_matching.php",
         "day122_problem05_conditionals_and_pattern_matching.php"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "day": 123,
+      "language": "ruby",
+      "problems_count": 5,
+      "files": [
+        "day123_problem01_loops_and_iterative_algorithms.rb",
+        "day123_problem02_loops_and_iterative_algorithms.rb",
+        "day123_problem03_loops_and_iterative_algorithms.rb",
+        "day123_problem04_loops_and_iterative_algorithms.rb",
+        "day123_problem05_loops_and_iterative_algorithms.rb"
       ]
     }
   ]
