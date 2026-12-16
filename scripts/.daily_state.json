@@ -1,6 +1,6 @@
 {
-  "current_day": 124,
-  "lang_index": 123,
+  "current_day": 125,
+  "lang_index": 124,
   "history": [
     {
       "date": "2026-08-18",
@@ -1574,6 +1574,19 @@
         "day123_problem03_loops_and_iterative_algorithms.rb",
         "day123_problem04_loops_and_iterative_algorithms.rb",
         "day123_problem05_loops_and_iterative_algorithms.rb"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "day": 124,
+      "language": "dart",
+      "problems_count": 5,
+      "files": [
+        "day124_problem01_functions.dart",
+        "day124_problem02_functions.dart",
+        "day124_problem03_functions.dart",
+        "day124_problem04_functions.dart",
+        "day124_problem05_functions.dart"
       ]
     }
   ]
