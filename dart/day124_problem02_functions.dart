@@ -6,3 +6,5 @@
 
 // Implementation for Day 124 Problem 2 in Dart
 // Topic: Functions, Closures and Lambdas
+
+// Test harness & execution verification
