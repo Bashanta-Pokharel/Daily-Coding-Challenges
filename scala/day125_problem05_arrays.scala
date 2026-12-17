@@ -6,3 +6,5 @@
 
 // Implementation for Day 125 Problem 5 in Scala
 // Topic: Arrays, Slices and Dynamic Buffers
+
+// Test harness & execution verification
