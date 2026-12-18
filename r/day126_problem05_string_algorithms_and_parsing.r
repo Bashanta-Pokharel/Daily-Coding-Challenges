@@ -6,3 +6,5 @@
 
 # Implementation for Day 126 Problem 5 in R
 # Topic: String Algorithms and Parsing
+
+# Test harness & execution verification
