@@ -1,6 +1,6 @@
 {
-  "current_day": 126,
-  "lang_index": 125,
+  "current_day": 127,
+  "lang_index": 126,
   "history": [
     {
       "date": "2026-08-18",
@@ -1600,6 +1600,19 @@
         "day125_problem03_arrays.scala",
         "day125_problem04_arrays.scala",
         "day125_problem05_arrays.scala"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day": 126,
+      "language": "r",
+      "problems_count": 5,
+      "files": [
+        "day126_problem01_string_algorithms_and_parsing.r",
+        "day126_problem02_string_algorithms_and_parsing.r",
+        "day126_problem03_string_algorithms_and_parsing.r",
+        "day126_problem04_string_algorithms_and_parsing.r",
+        "day126_problem05_string_algorithms_and_parsing.r"
       ]
     }
   ]
