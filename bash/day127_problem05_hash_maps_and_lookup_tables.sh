@@ -6,3 +6,5 @@
 
 # Implementation for Day 127 Problem 5 in Bash
 # Topic: Hash Maps and Lookup Tables
+
+# Test harness & execution verification
