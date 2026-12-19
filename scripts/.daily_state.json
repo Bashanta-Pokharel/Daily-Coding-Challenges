@@ -1,6 +1,6 @@
 {
-  "current_day": 127,
-  "lang_index": 126,
+  "current_day": 128,
+  "lang_index": 127,
   "history": [
     {
       "date": "2026-08-18",
@@ -1613,6 +1613,19 @@
         "day126_problem03_string_algorithms_and_parsing.r",
         "day126_problem04_string_algorithms_and_parsing.r",
         "day126_problem05_string_algorithms_and_parsing.r"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day": 127,
+      "language": "bash",
+      "problems_count": 5,
+      "files": [
+        "day127_problem01_hash_maps_and_lookup_tables.sh",
+        "day127_problem02_hash_maps_and_lookup_tables.sh",
+        "day127_problem03_hash_maps_and_lookup_tables.sh",
+        "day127_problem04_hash_maps_and_lookup_tables.sh",
+        "day127_problem05_hash_maps_and_lookup_tables.sh"
       ]
     }
   ]
