@@ -6,3 +6,5 @@
 
 -- Implementation for Day 128 Problem 1 in SQL
 -- Topic: Object-Oriented and Structural Design
+
+-- Test harness & execution verification
