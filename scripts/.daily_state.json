@@ -1,6 +1,6 @@
 {
-  "current_day": 128,
-  "lang_index": 127,
+  "current_day": 129,
+  "lang_index": 128,
   "history": [
     {
       "date": "2026-08-18",
@@ -1626,6 +1626,19 @@
         "day127_problem03_hash_maps_and_lookup_tables.sh",
         "day127_problem04_hash_maps_and_lookup_tables.sh",
         "day127_problem05_hash_maps_and_lookup_tables.sh"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "day": 128,
+      "language": "sql",
+      "problems_count": 5,
+      "files": [
+        "day128_problem01_object-oriented_and_structural_design.sql",
+        "day128_problem02_object-oriented_and_structural_design.sql",
+        "day128_problem03_object-oriented_and_structural_design.sql",
+        "day128_problem04_object-oriented_and_structural_design.sql",
+        "day128_problem05_object-oriented_and_structural_design.sql"
       ]
     }
   ]
