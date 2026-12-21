@@ -6,3 +6,5 @@
 
 -- Implementation for Day 129 Problem 4 in Lua
 -- Topic: Recursion and Divide-and-Conquer
+
+-- Test harness & execution verification
