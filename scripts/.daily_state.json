@@ -1,6 +1,6 @@
 {
-  "current_day": 129,
-  "lang_index": 128,
+  "current_day": 130,
+  "lang_index": 129,
   "history": [
     {
       "date": "2026-08-18",
@@ -1639,6 +1639,19 @@
         "day128_problem03_object-oriented_and_structural_design.sql",
         "day128_problem04_object-oriented_and_structural_design.sql",
         "day128_problem05_object-oriented_and_structural_design.sql"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "day": 129,
+      "language": "lua",
+      "problems_count": 5,
+      "files": [
+        "day129_problem01_recursion_and_divide-and-conquer.lua",
+        "day129_problem02_recursion_and_divide-and-conquer.lua",
+        "day129_problem03_recursion_and_divide-and-conquer.lua",
+        "day129_problem04_recursion_and_divide-and-conquer.lua",
+        "day129_problem05_recursion_and_divide-and-conquer.lua"
       ]
     }
   ]
