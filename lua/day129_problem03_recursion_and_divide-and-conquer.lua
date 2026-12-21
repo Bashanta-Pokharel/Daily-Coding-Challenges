@@ -4,4 +4,5 @@
 -- Daily Coding Practice & Algorithmic Problem Solving
 -- ==============================================================================
 
--- Problem 3 Scaffold for Lua
+-- Implementation for Day 129 Problem 3 in Lua
+-- Topic: Recursion and Divide-and-Conquer
