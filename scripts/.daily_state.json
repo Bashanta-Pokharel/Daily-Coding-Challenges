@@ -1,6 +1,6 @@
 {
-  "current_day": 130,
-  "lang_index": 129,
+  "current_day": 131,
+  "lang_index": 130,
   "history": [
     {
       "date": "2026-08-18",
@@ -1652,6 +1652,19 @@
         "day129_problem03_recursion_and_divide-and-conquer.lua",
         "day129_problem04_recursion_and_divide-and-conquer.lua",
         "day129_problem05_recursion_and_divide-and-conquer.lua"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day": 130,
+      "language": "julia",
+      "problems_count": 5,
+      "files": [
+        "day130_problem01_binary_search_and_sliding_windows.jl",
+        "day130_problem02_binary_search_and_sliding_windows.jl",
+        "day130_problem03_binary_search_and_sliding_windows.jl",
+        "day130_problem04_binary_search_and_sliding_windows.jl",
+        "day130_problem05_binary_search_and_sliding_windows.jl"
       ]
     }
   ]
