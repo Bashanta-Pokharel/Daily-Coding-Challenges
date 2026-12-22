@@ -6,3 +6,5 @@
 
 # Implementation for Day 130 Problem 5 in Julia
 # Topic: Binary Search and Sliding Windows
+
+# Test harness & execution verification
