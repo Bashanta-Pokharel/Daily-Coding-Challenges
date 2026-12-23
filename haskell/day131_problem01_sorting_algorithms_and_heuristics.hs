@@ -6,3 +6,5 @@
 
 -- Implementation for Day 131 Problem 1 in Haskell
 -- Topic: Sorting Algorithms and Heuristics
+
+-- Test harness & execution verification
