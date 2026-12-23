@@ -1,6 +1,6 @@
 {
-  "current_day": 131,
-  "lang_index": 130,
+  "current_day": 132,
+  "lang_index": 131,
   "history": [
     {
       "date": "2026-08-18",
@@ -1665,6 +1665,19 @@
         "day130_problem03_binary_search_and_sliding_windows.jl",
         "day130_problem04_binary_search_and_sliding_windows.jl",
         "day130_problem05_binary_search_and_sliding_windows.jl"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day": 131,
+      "language": "haskell",
+      "problems_count": 5,
+      "files": [
+        "day131_problem01_sorting_algorithms_and_heuristics.hs",
+        "day131_problem02_sorting_algorithms_and_heuristics.hs",
+        "day131_problem03_sorting_algorithms_and_heuristics.hs",
+        "day131_problem04_sorting_algorithms_and_heuristics.hs",
+        "day131_problem05_sorting_algorithms_and_heuristics.hs"
       ]
     }
   ]
