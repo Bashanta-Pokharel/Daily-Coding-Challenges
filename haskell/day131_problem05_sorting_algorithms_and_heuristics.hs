@@ -4,4 +4,5 @@
 -- Daily Coding Practice & Algorithmic Problem Solving
 -- ==============================================================================
 
--- Problem 5 Scaffold for Haskell
+-- Implementation for Day 131 Problem 5 in Haskell
+-- Topic: Sorting Algorithms and Heuristics
