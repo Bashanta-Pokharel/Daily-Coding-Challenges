@@ -1,6 +1,6 @@
 {
-  "current_day": 132,
-  "lang_index": 131,
+  "current_day": 133,
+  "lang_index": 132,
   "history": [
     {
       "date": "2026-08-18",
@@ -1678,6 +1678,19 @@
         "day131_problem03_sorting_algorithms_and_heuristics.hs",
         "day131_problem04_sorting_algorithms_and_heuristics.hs",
         "day131_problem05_sorting_algorithms_and_heuristics.hs"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "day": 132,
+      "language": "elixir",
+      "problems_count": 5,
+      "files": [
+        "day132_problem01_stacks_and_queues_data_structures.ex",
+        "day132_problem02_stacks_and_queues_data_structures.ex",
+        "day132_problem03_stacks_and_queues_data_structures.ex",
+        "day132_problem04_stacks_and_queues_data_structures.ex",
+        "day132_problem05_stacks_and_queues_data_structures.ex"
       ]
     }
   ]
