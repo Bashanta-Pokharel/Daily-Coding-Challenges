@@ -6,3 +6,5 @@
 
 # Implementation for Day 132 Problem 1 in Elixir
 # Topic: Stacks and Queues Data Structures
+
+# Test harness & execution verification
