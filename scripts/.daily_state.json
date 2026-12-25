@@ -1,6 +1,6 @@
 {
-  "current_day": 133,
-  "lang_index": 132,
+  "current_day": 134,
+  "lang_index": 133,
   "history": [
     {
       "date": "2026-08-18",
@@ -1691,6 +1691,19 @@
         "day132_problem03_stacks_and_queues_data_structures.ex",
         "day132_problem04_stacks_and_queues_data_structures.ex",
         "day132_problem05_stacks_and_queues_data_structures.ex"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day": 133,
+      "language": "python",
+      "problems_count": 5,
+      "files": [
+        "day133_problem01_linked_lists_and_pointer_graphs.py",
+        "day133_problem02_linked_lists_and_pointer_graphs.py",
+        "day133_problem03_linked_lists_and_pointer_graphs.py",
+        "day133_problem04_linked_lists_and_pointer_graphs.py",
+        "day133_problem05_linked_lists_and_pointer_graphs.py"
       ]
     }
   ]
