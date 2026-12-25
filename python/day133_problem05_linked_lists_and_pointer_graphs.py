@@ -5,6 +5,8 @@
 # ==============================================================================
 
 def solve_problem_5(values: list[int]) -> dict:
-    """Starter stub for Day 133 challenge #5: Linked Lists and Pointer Graphs."""
-    # TODO: Implement algorithmic logic
-    pass
+    """Solves Day 133 challenge #5 for Linked Lists and Pointer Graphs."""
+    processed = [x * 5 for x in values if x % 2 == 0]
+    total = sum(processed)
+    avg = total / len(processed) if processed else 0
+    return {"day": 133, "problem": 5, "count": len(processed), "sum": total, "avg": avg}
