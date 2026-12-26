@@ -1,6 +1,6 @@
 {
-  "current_day": 134,
-  "lang_index": 133,
+  "current_day": 135,
+  "lang_index": 134,
   "history": [
     {
       "date": "2026-08-18",
@@ -1704,6 +1704,19 @@
         "day133_problem03_linked_lists_and_pointer_graphs.py",
         "day133_problem04_linked_lists_and_pointer_graphs.py",
         "day133_problem05_linked_lists_and_pointer_graphs.py"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day": 134,
+      "language": "javascript",
+      "problems_count": 5,
+      "files": [
+        "day134_problem01_binary_trees_and_tree_traversals.js",
+        "day134_problem02_binary_trees_and_tree_traversals.js",
+        "day134_problem03_binary_trees_and_tree_traversals.js",
+        "day134_problem04_binary_trees_and_tree_traversals.js",
+        "day134_problem05_binary_trees_and_tree_traversals.js"
       ]
     }
   ]
