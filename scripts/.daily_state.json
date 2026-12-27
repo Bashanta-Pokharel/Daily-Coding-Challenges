@@ -1,6 +1,6 @@
 {
-  "current_day": 135,
-  "lang_index": 134,
+  "current_day": 136,
+  "lang_index": 135,
   "history": [
     {
       "date": "2026-08-18",
@@ -1717,6 +1717,19 @@
         "day134_problem03_binary_trees_and_tree_traversals.js",
         "day134_problem04_binary_trees_and_tree_traversals.js",
         "day134_problem05_binary_trees_and_tree_traversals.js"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "day": 135,
+      "language": "typescript",
+      "problems_count": 5,
+      "files": [
+        "day135_problem01_graph_algorithms_bfs_and_dfs.ts",
+        "day135_problem02_graph_algorithms_bfs_and_dfs.ts",
+        "day135_problem03_graph_algorithms_bfs_and_dfs.ts",
+        "day135_problem04_graph_algorithms_bfs_and_dfs.ts",
+        "day135_problem05_graph_algorithms_bfs_and_dfs.ts"
       ]
     }
   ]
