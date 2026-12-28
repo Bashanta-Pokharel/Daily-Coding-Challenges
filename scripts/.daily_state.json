@@ -1,6 +1,6 @@
 {
-  "current_day": 136,
-  "lang_index": 135,
+  "current_day": 137,
+  "lang_index": 136,
   "history": [
     {
       "date": "2026-08-18",
@@ -1730,6 +1730,19 @@
         "day135_problem03_graph_algorithms_bfs_and_dfs.ts",
         "day135_problem04_graph_algorithms_bfs_and_dfs.ts",
         "day135_problem05_graph_algorithms_bfs_and_dfs.ts"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "day": 136,
+      "language": "c",
+      "problems_count": 5,
+      "files": [
+        "day136_problem01_dynamic_programming_and_memoization.c",
+        "day136_problem02_dynamic_programming_and_memoization.c",
+        "day136_problem03_dynamic_programming_and_memoization.c",
+        "day136_problem04_dynamic_programming_and_memoization.c",
+        "day136_problem05_dynamic_programming_and_memoization.c"
       ]
     }
   ]
