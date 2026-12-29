@@ -1,6 +1,6 @@
 {
-  "current_day": 137,
-  "lang_index": 136,
+  "current_day": 138,
+  "lang_index": 137,
   "history": [
     {
       "date": "2026-08-18",
@@ -1743,6 +1743,19 @@
         "day136_problem03_dynamic_programming_and_memoization.c",
         "day136_problem04_dynamic_programming_and_memoization.c",
         "day136_problem05_dynamic_programming_and_memoization.c"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 137,
+      "language": "cpp",
+      "problems_count": 5,
+      "files": [
+        "day137_problem01_bitwise_manipulation_and_masking.cpp",
+        "day137_problem02_bitwise_manipulation_and_masking.cpp",
+        "day137_problem03_bitwise_manipulation_and_masking.cpp",
+        "day137_problem04_bitwise_manipulation_and_masking.cpp",
+        "day137_problem05_bitwise_manipulation_and_masking.cpp"
       ]
     }
   ]
