@@ -6,3 +6,5 @@
 
 // Implementation for Day 138 Problem 3 in C#
 // Topic: Concurrency and Async Pipelines
+
+// Test harness & execution verification
