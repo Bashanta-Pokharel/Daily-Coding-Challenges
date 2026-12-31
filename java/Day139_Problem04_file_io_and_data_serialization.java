@@ -14,6 +14,8 @@ public class Day139_Problem04_file_io_and_data_serialization {
         List<Integer> numbers = Arrays.asList(12, 23, 34, 45, 56, 67);
         List<Integer> evens = numbers.stream().filter(n -> n % 2 == 0).map(n -> n * 4).collect(Collectors.toList());
         int sum = evens.stream().mapToInt(Integer::intValue).sum();
+        boolean verified = !evens.isEmpty() && sum > 0;
         System.out.println("Result List: " + evens + " | Sum: " + sum);
+        System.out.println("Verification passed: " + verified);
     }
 }
