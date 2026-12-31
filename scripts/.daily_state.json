@@ -1,6 +1,6 @@
 {
-  "current_day": 139,
-  "lang_index": 138,
+  "current_day": 140,
+  "lang_index": 139,
   "history": [
     {
       "date": "2026-08-18",
@@ -1769,6 +1769,19 @@
         "day138_problem03_concurrency_and_async_pipelines.cs",
         "day138_problem04_concurrency_and_async_pipelines.cs",
         "day138_problem05_concurrency_and_async_pipelines.cs"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": 139,
+      "language": "java",
+      "problems_count": 5,
+      "files": [
+        "Day139_Problem01_file_io_and_data_serialization.java",
+        "Day139_Problem02_file_io_and_data_serialization.java",
+        "Day139_Problem03_file_io_and_data_serialization.java",
+        "Day139_Problem04_file_io_and_data_serialization.java",
+        "Day139_Problem05_file_io_and_data_serialization.java"
       ]
     }
   ]
