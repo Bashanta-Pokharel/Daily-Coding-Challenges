@@ -19,3 +19,5 @@ public class Day139_Problem05_file_io_and_data_serialization {
         System.out.println("Verification passed: " + verified);
     }
 }
+
+// Complexity: O(N) time, O(N) space
