@@ -4,4 +4,5 @@
 // Daily Coding Practice & Algorithmic Problem Solving
 // ==============================================================================
 
-// Problem 2 Scaffold for Kotlin
+// Implementation for Day 140 Problem 2 in Kotlin
+// Topic: Error Handling and Result Enums
