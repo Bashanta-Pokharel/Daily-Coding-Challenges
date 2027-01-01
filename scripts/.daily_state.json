@@ -1,6 +1,6 @@
 {
-  "current_day": 140,
-  "lang_index": 139,
+  "current_day": 141,
+  "lang_index": 140,
   "history": [
     {
       "date": "2026-08-18",
@@ -1782,6 +1782,19 @@
         "Day139_Problem03_file_io_and_data_serialization.java",
         "Day139_Problem04_file_io_and_data_serialization.java",
         "Day139_Problem05_file_io_and_data_serialization.java"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "day": 140,
+      "language": "kotlin",
+      "problems_count": 5,
+      "files": [
+        "day140_problem01_error_handling_and_result_enums.kt",
+        "day140_problem02_error_handling_and_result_enums.kt",
+        "day140_problem03_error_handling_and_result_enums.kt",
+        "day140_problem04_error_handling_and_result_enums.kt",
+        "day140_problem05_error_handling_and_result_enums.kt"
       ]
     }
   ]
