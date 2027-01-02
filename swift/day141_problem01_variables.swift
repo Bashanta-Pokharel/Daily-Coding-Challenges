@@ -4,4 +4,5 @@
 // Daily Coding Practice & Algorithmic Problem Solving
 // ==============================================================================
 
-// Problem 1 Scaffold for Swift
+// Implementation for Day 141 Problem 1 in Swift
+// Topic: Variables, Types and Memory Models
