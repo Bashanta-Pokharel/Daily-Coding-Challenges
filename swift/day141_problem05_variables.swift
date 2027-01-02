@@ -6,3 +6,5 @@
 
 // Implementation for Day 141 Problem 5 in Swift
 // Topic: Variables, Types and Memory Models
+
+// Test harness & execution verification
