@@ -1,6 +1,6 @@
 {
-  "current_day": 141,
-  "lang_index": 140,
+  "current_day": 142,
+  "lang_index": 141,
   "history": [
     {
       "date": "2026-08-18",
@@ -1795,6 +1795,19 @@
         "day140_problem03_error_handling_and_result_enums.kt",
         "day140_problem04_error_handling_and_result_enums.kt",
         "day140_problem05_error_handling_and_result_enums.kt"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "day": 141,
+      "language": "swift",
+      "problems_count": 5,
+      "files": [
+        "day141_problem01_variables.swift",
+        "day141_problem02_variables.swift",
+        "day141_problem03_variables.swift",
+        "day141_problem04_variables.swift",
+        "day141_problem05_variables.swift"
       ]
     }
   ]
